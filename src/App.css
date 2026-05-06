@@ -1,0 +1,118 @@
+.app-container {
+  width: min(760px, 100%);
+  margin: 0 auto;
+  padding: 24px 16px 40px;
+  box-sizing: border-box;
+}
+
+h1 {
+  margin-bottom: 6px;
+}
+
+.subtitle {
+  margin-bottom: 22px;
+  color: #5b6475;
+}
+
+.screen-nav {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.tab-btn {
+  background: #e5e7eb;
+  color: #1f2937;
+}
+
+.tab-btn.active {
+  background: #1d4ed8;
+  color: #ffffff;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #dbe3ef;
+  border-radius: 10px;
+  padding: 16px;
+  margin-bottom: 16px;
+  text-align: left;
+}
+
+.form-grid {
+  display: grid;
+  gap: 10px;
+}
+
+label {
+  display: grid;
+  gap: 6px;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+input,
+select,
+button {
+  font: inherit;
+}
+
+input,
+select {
+  border: 1px solid #c5cfde;
+  border-radius: 8px;
+  padding: 10px;
+}
+
+button {
+  border: 0;
+  border-radius: 8px;
+  padding: 10px 14px;
+  cursor: pointer;
+  background: #1d4ed8;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.user-details p {
+  margin: 6px 0;
+}
+
+.muted {
+  color: #6b7280;
+}
+
+.danger-btn {
+  margin-top: 12px;
+  background: #dc2626;
+}
+
+.status-message {
+  border-radius: 8px;
+  padding: 12px;
+  font-weight: 600;
+}
+
+.status-message.success {
+  background: #e7f8ee;
+  color: #0f5132;
+  border: 1px solid #b7e4c7;
+}
+
+.status-message.error {
+  background: #fdebec;
+  color: #842029;
+  border: 1px solid #f5c2c7;
+}
